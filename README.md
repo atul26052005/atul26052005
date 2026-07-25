@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Atul Mishra 👋
 
-<!--
-**atul26052005/atul26052005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year Computer Engineering Student
+💻 Software Engineer | AI | Cybersecurity
+📍 Maharashtra, India
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning Full Stack Development
+- 🤖 Interested in Artificial Intelligence
+- 🔐 Passionate about Cybersecurity
+- ☁ AWS Cloud Foundations Certified
+- 🏆 Techgium Hackathon Finalist
+- 🏅 SIH Internal Hackathon Top 45 Teams
+
+## Tech Stack
+
+Java
+Python
+C++
+JavaScript
+React
+Spring Boot
+MySQL
+Git
+GitHub
+AWS
+Azure AI
+
+## Certifications
+
+- AWS Cloud Foundations
+- Microsoft Azure AI Fundamentals
+- Harvard CS50 Python
+- Palo Alto Networks Cybersecurity
+
+## Connect
+
+LinkedIn:
+Portfolio:
+Email:
