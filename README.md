@@ -1,41 +1,13 @@
-# Hi, I'm Atul Mishra 👋
+# Hi there 👋, I'm Atul Mishra
 
-🎓 Final Year Computer Engineering Student
-💻 Software Engineer | AI | Cybersecurity
-📍 Maharashtra, India
+### 💻 Computer Engineering Student | Software Developer | Cybersecurity Enthusiast
 
-## About Me
+I'm passionate about building software, solving real-world problems, and continuously learning new technologies.
 
-- 🌱 Learning Full Stack Development
-- 🤖 Interested in Artificial Intelligence
-- 🔐 Passionate about Cybersecurity
-- ☁ AWS Cloud Foundations Certified
-- 🏆 Techgium Hackathon Finalist
-- 🏅 SIH Internal Hackathon Top 45 Teams
+Currently, I'm focused on:
+- 🌱 Full-Stack Development
+- 🔐 Cybersecurity
+- ☁️ Cloud Computing
+- 🤖 Artificial Intelligence
 
-## Tech Stack
-
-Java
-Python
-C++
-JavaScript
-React
-Spring Boot
-MySQL
-Git
-GitHub
-AWS
-Azure AI
-
-## Certifications
-
-- AWS Cloud Foundations
-- Microsoft Azure AI Fundamentals
-- Harvard CS50 Python
-- Palo Alto Networks Cybersecurity
-
-## Connect
-
-LinkedIn:
-Portfolio:
-Email:
+---
