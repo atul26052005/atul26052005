@@ -18,14 +18,7 @@ Currently, I'm focused on:
 </p>
 
 ---
-## 📊 GitHub Stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=atul26052005&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atul26052005&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
 ## 🚀 Welcome
 
 <p align="center">
@@ -68,13 +61,7 @@ A collection of Java programs and Data Structures & Algorithms solutions for int
 </p>
 
 ---
-## 🔥 GitHub Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=atul26052005&theme=tokyonight&hide_border=true" />
-</p>
-
----
 ## 🏆 Achievements
 
 - 🥇 **Techgium Hackathon Finalist**
