@@ -1,74 +1,122 @@
-# Hi there 👋, I'm Atul Mishra
+# 👋 Hi, I'm Atul Mishra
 
-### 💻 Computer Engineering Student | Software Developer | Cybersecurity Enthusiast
+### 💻 Software Engineer | AI & Cybersecurity | Full-Stack Development
 
-I'm passionate about building software, solving real-world problems, and continuously learning new technologies.
+I'm a Computer Engineering student passionate about building scalable software, AI-powered applications, and cybersecurity solutions.
 
-Currently, I'm focused on:
-- 🌱 Full-Stack Development
-- 🔐 Cybersecurity
-- ☁️ Cloud Computing
-- 🤖 Artificial Intelligence
-
----
-## 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,react,ts,js,html,css,mysql,docker,git,github,vscode,aws" />
-</p>
+I enjoy turning real-world problems into practical products using modern software engineering technologies.
 
 ---
 
-## 🚀 Welcome
+## 🚀 What I'm Working On
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+Developer;Cybersecurity+Enthusiast;Computer+Engineering+Student;Always+Learning+New+Technologies" />
-</p>
+* 🤖 AI-powered applications and intelligent automation
+* 💻 Full-stack web development
+* 🔐 Cybersecurity and secure software development
+* ☁️ Cloud, DevOps and containerized applications
+* 🧠 Data Structures & Algorithms with Java
 
 ---
-## 🚀 Featured Projects
+
+## 🛠️ Technical Skills
+
+### Languages
+
+Java • Python • JavaScript • TypeScript • SQL
+
+### Frontend
+
+React.js • HTML • CSS
+
+### Backend
+
+Node.js • Express.js • Flask • REST APIs
+
+### Databases
+
+MySQL • MongoDB
+
+### AI & Machine Learning
+
+Artificial Intelligence • Generative AI • AI Model Integration
+
+### Cybersecurity
+
+Network Security • Web Security • Threat Detection • OWASP
+
+### DevOps & Cloud
+
+Docker • Git • GitHub Actions • AWS
+
+### Tools
+
+Git • GitHub • Linux • VS Code
+
+---
+
+## 🔥 Featured Projects
 
 ### 🧠 Cognifloe
-AI-powered middleware platform developed during a hackathon that intelligently routes user requests to suitable AI models.
 
-🔗 Repository: https://github.com/atul26052005/Cognifloe
+AI-powered middleware platform for intelligent workflow automation and AI model routing.
+
+**Tech:** React • TypeScript • Java • MySQL • Docker • AI
+
+🔗 [View Project](https://github.com/atul26052005/Cognifloe)
 
 ---
 
-### ⛓️ Blockchain Project
-A blockchain-based application built using modern web technologies and smart contract concepts.
+### 🔐 Cybersecurity Projects
+
+Projects focused on threat detection, security analysis and secure application development.
+
+**Focus:** Cybersecurity • Threat Detection • Web Security • Security Analytics
+
+---
+
+### ⛓️ Blockchain Application
+
+A blockchain-based application exploring smart contracts, decentralized applications and modern web technologies.
+
+**Tech:** React • Solidity • Blockchain
 
 ---
 
 ### 💻 Java & DSA
-A collection of Java programs and Data Structures & Algorithms solutions for interview preparation.
 
----
-## 🌐 Connect with Me
+Collection of Java implementations and Data Structures & Algorithms problems focused on technical interview preparation.
 
-<p align="left">
-<a href="https://github.com/atul26052005" target="blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="[https://www.linkedin.com/in/Atul Mishra/](https://www.linkedin.com/in/mishra-atul-/)" target="blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:matul4104@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-</p>
+**Tech:** Java • DSA • Algorithms
 
 ---
 
 ## 🏆 Achievements
 
-- 🥇 **Techgium Hackathon Finalist**
-- 🚀 **Smart India Hackathon (SIH) – Top 45 Teams**
-- ☁️ **AWS Academy Cloud Foundations**
-- 🤖 **Microsoft Azure AI Fundamentals**
-- 🛡️ **Palo Alto Networks Virtual Cybersecurity Internship**
-- 🐍 **Harvard CS50's Introduction to Programming with Python**
+* 🥇 **Techgium Hackathon — Finalist**
+* 🚀 **Smart India Hackathon — Top 45 Teams**
+* 🛡️ **Palo Alto Networks — Virtual Cybersecurity Internship**
+* ☁️ **AWS Academy — Cloud Foundations**
+* 🤖 **Microsoft — Azure AI Fundamentals**
+* 🐍 **HarvardX — CS50's Introduction to Programming with Python**
 
 ---
+
+## 📚 Currently Learning
+
+* Advanced Java & DSA
+* System Design
+* Cybersecurity
+* AI Engineering
+* Cloud & DevOps
+* Secure Software Development
+
+---
+
+## 📫 Connect With Me
+
+* 💼 [LinkedIn](https://www.linkedin.com/in/atul-mishra-84169b277/)
+* 💻 [GitHub](https://github.com/atul26052005)
+
+---
+
+⭐ If you find my projects useful, consider giving them a star!
